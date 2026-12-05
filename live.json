@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-05T16:42:17.072Z",
+ "keyword": "tmfrz",
+ "sources": {
+  "twitch": {
+   "ok": false,
+   "configured": false,
+   "count": 0
+  },
+  "kick": {
+   "ok": false,
+   "configured": false,
+   "count": 0
+  }
+ },
+ "streams": []
+}
